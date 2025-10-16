@@ -1,0 +1,20 @@
+{
+  "name": "solace-path-website",
+  "version": "1.0.0",
+  "description": "Official Solace Path Website - Esports Organization",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["solace-path", "esports", "website", "gaming"],
+  "author": "Solace Path Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
